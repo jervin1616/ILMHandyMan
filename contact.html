@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get a free quote from ILM Handyman in Wilmington, NC. Marcus personally responds within 1 business day. Licensed, insured, flat-rate pricing.">
+  <title>Contact | ILM Handyman — Get a Free Quote</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="navbar-logo">ILM <span>Handyman</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="navbar-menu" id="navbar-menu">
+        <ul class="navbar-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">No Runaround</span>
+      <h1>Get Your Free Quote</h1>
+      <p class="page-hero-sub">Fill out the form below and Marcus will personally respond within 1 business day.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT FORM + SIDEBAR
+  ============================================================ -->
+  <section class="section-dark">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- FORM -->
+        <div>
+          <form
+            action="https://api.web3forms.com/submit"
+            method="POST"
+            class="contact-form"
+          >
+            <!-- Web3Forms hidden fields -->
+            <input type="hidden" name="access_key" value="REPLACE_WITH_WEB3FORMS_KEY">
+            <input type="hidden" name="subject" value="New Quote Request — ILM Handyman">
+            <input type="hidden" name="redirect" value="thanks.html">
+            <input type="checkbox" name="botcheck" style="display:none;">
+
+            <div class="form-group required">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required>
+            </div>
+
+            <div class="form-group required">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(910) 555-0000">
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service">
+                <option value="" disabled selected>Select a service...</option>
+                <option value="General Repairs">General Repairs</option>
+                <option value="Carpentry & Trim">Carpentry &amp; Trim</option>
+                <option value="Pressure Washing">Pressure Washing</option>
+                <option value="Drywall & Painting">Drywall &amp; Painting</option>
+                <option value="Fixture Installation">Fixture Installation</option>
+                <option value="Deck & Fence Work">Deck &amp; Fence Work</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="description">Brief Description of Job</label>
+              <textarea id="description" name="description" placeholder="Tell us a little about what needs to be done — location in the home, size, any urgency..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="referral">How Did You Hear About Us?</label>
+              <select id="referral" name="referral">
+                <option value="" disabled selected>Select one...</option>
+                <option value="Google">Google</option>
+                <option value="Referral">Referral from a friend or neighbor</option>
+                <option value="Facebook">Facebook</option>
+                <option value="Nextdoor">Nextdoor</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; padding: 1rem;">
+              Submit Quote Request
+            </button>
+
+            <p style="font-size:0.8rem; color: var(--text-muted); margin-top:1rem; margin-bottom:0;">
+              We do not share your information with third parties. Marcus personally reads every request.
+            </p>
+
+          </form>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside class="contact-sidebar">
+          <div class="contact-info-block">
+            <h3>Contact Info</h3>
+
+            <div class="contact-info-item">
+              <span class="ci-icon">&#128222;</span>
+              <div>
+                <p>Call or Text</p>
+                <a href="tel:+19105550147">(910) 555-0147</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="ci-icon">&#128140;</span>
+              <div>
+                <p>Email</p>
+                <a href="mailto:info@ilmhandyman.com">info@ilmhandyman.com</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="ci-icon">&#128205;</span>
+              <div>
+                <p>Based in</p>
+                <a>Wilmington, NC</a>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="service-area-block">
+            <strong style="display:block; font-family: var(--font-head); font-size:0.82rem; letter-spacing:0.1em; text-transform:uppercase; color: var(--text-light); margin-bottom:0.6rem;">Service Area</strong>
+            Wilmington &middot; Leland &middot; Ogden &middot; Porters Neck &middot; Wrightsville Beach &middot; Carolina Beach<br><br>
+            <strong style="color: var(--accent);">Brunswick County &middot; Pender County</strong><br>
+            and surrounding communities
+          </div>
+
+          <div style="margin-top:1.5rem; padding: 1.5rem; background: var(--bg-section); border: 1px solid var(--border);">
+            <p style="font-size:0.88rem; color: var(--text-muted); margin-bottom:0.4rem;"><strong style="color:var(--text-light);">Response Time</strong></p>
+            <p style="font-size:0.88rem; color: var(--text-muted); margin-bottom:0;">Marcus personally responds to every quote request within 1 business day. Most jobs are scheduled within the same week.</p>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">ILM <span>Handyman</span></div>
+          <p class="footer-tagline">Built Right. Done Right.<br>Wilmington's Trusted Trade.</p>
+        </div>
+        <div>
+          <nav class="footer-nav">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="contact.html">Get a Free Quote</a>
+          </nav>
+        </div>
+        <div class="footer-contact">
+          <p><strong>(910) 555-0147</strong></p>
+          <p><a href="mailto:info@ilmhandyman.com">info@ilmhandyman.com</a></p>
+          <p>Wilmington, NC</p>
+          <p>Serving Brunswick County &amp; Pender County</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 ILM Handyman LLC &middot; Wilmington, NC &middot; All Rights Reserved</span>
+        <span>Licensed &amp; Insured &middot; NC General Contractor</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const menu = document.getElementById('navbar-menu');
+    hamburger.addEventListener('click', () => {
+      const isOpen = menu.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+  </script>
+
+</body>
+</html>
